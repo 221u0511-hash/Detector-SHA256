@@ -45,3 +45,26 @@ replay_pid*
 # Archivos temporales de Windows
 Thumbs.db
 Desktop.ini
+# Carpetas de compilacion
+/build/
+/build8/
+/bin/
+
+# Configuracion local
+/.vscode/
+
+# Registros locales
+/manifiesto.txt
+/historial.txt
+
+# Archivos de pruebas
+/pruebas/
+/pruebas_documentacion/
+*.bin
+
+# Permitir el JAR ejecutable
+!/DetectorSHA256.jar
+
+# Archivos temporales
+Thumbs.db
+Desktop.ini
